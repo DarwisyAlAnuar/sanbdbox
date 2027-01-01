@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2C221E">
+<meta property="og:title" content="Walimatulurus Darwisy &amp; Umairah">
+<meta property="og:description" content="Undangan majlis perkahwinan">
+<title>Darwisy &amp; Umairah · Undangan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri&family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ivory:#F7F3EB; --espresso:#2C221E; --gold:#B8944F; --taupe:#8C7A6B;
+  --gold-ink:#856528; --taupe-ink:#6F5F52; --line:rgba(184,148,79,.45);
+  --serif:"Cormorant Garamond",Georgia,serif;
+  --caps:"Cinzel",Georgia,serif;
+  --script:"Pinyon Script",cursive;
+  --arabic:"Amiri","Traditional Arabic",serif;
+  --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .27 0 0 0 0 .2 0 0 0 .16 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  --nav-h:calc(64px + env(safe-area-inset-bottom));
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden}
+body{background:#1d1613 radial-gradient(ellipse at 50% 35%,#46362e,#1d1613 75%);color:var(--espresso);font-family:var(--serif);line-height:1.4;-webkit-font-smoothing:antialiased}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+svg{display:block}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* ───────── Cover ───────── */
+.cover{position:fixed;inset:0;z-index:30;display:grid;place-items:center;padding:clamp(14px,3vmin,34px);
+  background-color:#372a24;
+  background-image:var(--grain),
+    repeating-linear-gradient(0deg,rgba(255,240,215,.045) 0 1px,transparent 1px 3px),
+    repeating-linear-gradient(90deg,rgba(0,0,0,.12) 0 1px,transparent 1px 3px),
+    radial-gradient(ellipse at 50% 40%,#4a3930,#2C221E 70%);
+  color:var(--ivory);transform-origin:left center;
+  transition:transform 1.15s cubic-bezier(.65,0,.25,1),opacity 1.15s ease,visibility 0s 1.15s}
+.cover.open{transform:perspective(1800px) rotateY(-75deg);opacity:0;visibility:hidden;pointer-events:none}
+.cover__frame{position:relative;width:100%;max-width:520px;height:100%;max-height:820px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:clamp(8px,2vh,20px);
+  border:1px solid var(--gold);box-shadow:0 0 0 5px transparent,0 0 0 6px var(--line),inset 0 1px 2px rgba(0,0,0,.6),0 1px 0 rgba(255,235,200,.14);padding:24px}
+.monogram{width:clamp(110px,24vh,180px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;border:1px solid var(--gold);outline:1px solid var(--line);outline-offset:6px;margin:8px}
+.monogram span{font-family:var(--caps);font-size:clamp(1.5rem,4.6vh,2.2rem);letter-spacing:.08em;color:#d3b476;text-shadow:0 -1px 1px rgba(0,0,0,.7),0 1px 0 rgba(255,235,200,.18)}
+.monogram i{font-family:var(--script);font-style:normal;font-size:1.25em;margin:0 .1em}
+.micro{font-family:var(--caps);font-size:.68rem;letter-spacing:.32em;text-transform:uppercase}
+.cover .micro{color:#cdb58a}
+.cover__names{font-family:var(--script);font-weight:400;font-size:clamp(2.4rem,7vh,3.6rem);line-height:1.2;color:var(--ivory)}
+.guest{font-style:italic;font-size:1.05rem;color:#e6dccb;overflow-wrap:anywhere}
+.btn-open{margin-top:1vh;padding:14px 34px;border:1px solid var(--gold);font-family:var(--caps);font-size:.75rem;letter-spacing:.28em;text-transform:uppercase;color:#e4cd9c;transition:background .4s,color .4s}
+.btn-open:hover{background:var(--gold);color:var(--espresso)}
+
+/* ───────── Book ───────── */
+.stage{height:100vh;height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.book{position:relative;width:100%;height:calc(100% - var(--nav-h));perspective:2200px}
+.spread{position:absolute;inset:0;display:block;overflow-y:auto;overscroll-behavior:contain;background:var(--ivory) var(--grain);opacity:0;visibility:hidden;transition:opacity .45s,visibility 0s .45s}
+.spread.active{opacity:1;visibility:visible;transition:opacity .45s}
+.page{position:relative;min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:26px 24px;gap:.75em;font-size:16px}
+.page>*{flex-shrink:0}
+
+/* deckled edge between stacked pages (mobile) */
+.deckle{display:block;width:100%;height:16px;color:var(--line)}
+
+h2{font-weight:500;font-size:1.9em;line-height:1.1}
+.chapter{font-family:var(--caps);font-size:.68rem;letter-spacing:.32em;color:var(--gold-ink);text-transform:uppercase}
+.muted{color:var(--taupe-ink)}
+.italic{font-style:italic}
+.arabic{font-family:var(--arabic);font-size:1.65em;line-height:1.9;direction:rtl}
+.rule{width:150px;height:14px;color:var(--gold)}
+.botanical{color:var(--taupe);fill:none;stroke:currentColor;stroke-width:1;stroke-linecap:round;stroke-linejoin:round}
+.sprig{width:4.2em;height:4.2em}
+.corner{position:absolute;width:clamp(64px,11vw,120px);opacity:.55;pointer-events:none}
+.corner.tl{top:6px;left:6px}
+.corner.br{bottom:6px;right:6px;transform:rotate(180deg)}
+
+.names{font-family:var(--script);font-weight:400;font-size:3.9em;line-height:1.05}
+.names span{display:block;padding:0 .25em;
+  background:linear-gradient(105deg,#7d5f26 10%,#b8944f 35%,#e3cb93 48%,#a88440 62%,#76591f 90%);
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.names .amp{font-size:.62em;line-height:.9}
+
+.next{margin-top:.6em;font-family:var(--caps);font-size:.66rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-ink);padding:10px 6px;border-bottom:1px solid var(--line)}
+
+/* Countdown */
+.countdown{display:flex;align-items:flex-start;justify-content:center;gap:.35em;width:100%}
+.unit{min-width:3.7em}
+.unit b{display:block;font-weight:500;font-size:2.5em;line-height:1;font-variant-numeric:lining-nums tabular-nums}
+.unit small{font-family:var(--caps);font-size:.58rem;letter-spacing:.18em;color:var(--taupe-ink);text-transform:uppercase}
+.colon{font-size:1.8em;line-height:1.2;color:var(--gold)}
+.dates p:first-child{font-size:1.35em;font-weight:600}
+
+/* Aturcara */
+.programme{list-style:none;width:100%;max-width:360px}
+.programme li{display:grid;grid-template-columns:6.4em 1fr;gap:.9em;align-items:baseline;text-align:left;padding:.42em 0;border-bottom:1px dotted var(--line)}
+.programme time{font-family:var(--caps);font-size:.7rem;letter-spacing:.06em;color:var(--gold-ink);text-align:right;white-space:nowrap}
+.programme span{font-size:1.08em}
+.swatches{display:flex;gap:1.5em;justify-content:center;list-style:none}
+.swatches li{display:flex;flex-direction:column;align-items:center;gap:.45em;font-size:.86em}
+.swatches i{width:2.4em;height:2.4em;border-radius:50%;background:var(--c);box-shadow:inset 0 2px 4px rgba(44,34,30,.22),0 0 0 3px var(--ivory),0 0 0 4px var(--line)}
+
+/* Map */
+.map{width:100%;max-width:400px;aspect-ratio:16/9;border:1px solid var(--line);padding:5px;background:#fbf8f2}
+.map svg,.map iframe{width:100%;height:100%;border:0}
+.btn-row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 20px;border:1px solid var(--gold);font-family:var(--caps);font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;transition:background .3s,color .3s}
+.btn:hover,.btn.solid{background:var(--espresso);color:var(--ivory);border-color:var(--espresso)}
+.btn:disabled{opacity:.55;cursor:wait}
+
+/* Reply card */
+.card{width:100%;max-width:400px;background:#fcfaf5;border:1px solid var(--line);outline:1px solid var(--line);outline-offset:-6px;box-shadow:0 8px 22px rgba(44,34,30,.12);padding:1.2em 1.4em;display:flex;flex-direction:column;gap:.65em;text-align:left}
+.card h3{font-weight:500;font-size:1.5em;text-align:center;line-height:1.1}
+.card label,.card legend{font-family:var(--caps);font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:var(--taupe-ink)}
+.card input[type=text],.card select,.card textarea{width:100%;background:transparent;border:0;border-bottom:1px solid var(--taupe);border-radius:0;padding:4px 2px;font-size:16px}
+.card textarea{resize:vertical;min-height:2.6em}
+fieldset{border:0}
+.choice{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:4px}
+.choice label{position:relative;display:block}
+.choice input{position:absolute;opacity:0}
+.choice span{display:block;text-align:center;padding:9px 4px;border:1px solid var(--line);color:var(--espresso)}
+.choice input:checked+span{background:var(--espresso);color:var(--ivory);border-color:var(--espresso)}
+.choice input:focus-visible+span{outline:2px solid var(--gold);outline-offset:2px}
+.status{text-align:center;font-style:italic;min-height:1.3em}
+
+/* Contacts */
+.contacts{list-style:none;width:100%;max-width:380px}
+.contacts li{display:flex;align-items:center;gap:10px;text-align:left;padding:.7em 0;border-bottom:1px solid var(--line)}
+.contacts div{flex:1;min-width:0}
+.contacts b{display:block;font-weight:600;font-size:1.1em}
+.contacts small{color:var(--taupe-ink)}
+.round{width:44px;height:44px;flex:none;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold-ink);transition:background .3s,color .3s}
+.round:hover{background:var(--espresso);color:var(--ivory)}
+.round svg{width:19px;height:19px}
+
+/* ───────── Tabs, audio ───────── */
+.tabs{height:var(--nav-h);width:100%;display:flex;justify-content:center;align-items:center;gap:6px;padding:0 66px env(safe-area-inset-bottom) 14px}
+.tabs button{min-width:52px;height:44px;font-family:var(--caps);font-size:.85rem;letter-spacing:.1em;color:#cbb99a;border-bottom:1px solid transparent;transition:color .3s,border-color .3s}
+.tabs button[aria-selected=true]{color:#f0d9a4;border-color:var(--gold)}
+.audio{position:fixed;z-index:20;right:14px;bottom:calc(10px + env(safe-area-inset-bottom));width:44px;height:44px;border-radius:50%;border:1px solid var(--gold);background:var(--espresso);color:#e4cd9c;display:grid;place-items:center;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.audio svg{width:20px;height:20px}
+.audio .off{display:none}
+.audio[aria-pressed=false] .off{display:block}
+.audio[aria-pressed=false] .on{display:none}
+.toast{position:fixed;z-index:25;right:14px;bottom:calc(64px + env(safe-area-inset-bottom));max-width:260px;background:var(--espresso);color:var(--ivory);border:1px solid var(--gold);padding:8px 12px;font-size:.95rem}
+
+.leaf{display:none}
+
+/* ───────── Desktop: two-page spread ───────── */
+@media (min-width:900px) and (min-height:560px){
+  :root{--nav-h:64px}
+  .stage{padding:18px 24px 0}
+  .book{max-width:1080px;height:min(760px,calc(100dvh - var(--nav-h) - 18px));box-shadow:0 30px 60px rgba(0,0,0,.5),0 0 0 7px #4a382e,0 0 0 8px var(--line)}
+  .spread{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:100%;overflow:hidden}
+  .spread::after{content:"";position:absolute;top:0;bottom:0;left:50%;width:70px;transform:translateX(-50%);pointer-events:none;
+    background:linear-gradient(90deg,transparent,rgba(44,34,30,.07) 35%,rgba(44,34,30,.2) 50%,rgba(255,255,255,.35) 53%,rgba(44,34,30,.05) 68%,transparent)}
+  .page{height:100%;min-height:0;overflow-y:auto;justify-content:safe center;padding:20px 40px;gap:.7em;font-size:clamp(13px,2.15vh,17px)}
+  .deckle{display:none}
+  .next{display:none}
+  .card{gap:.5em;padding:1em 1.4em}
+  .leaf{display:block;position:absolute;top:0;width:50%;height:100%;z-index:5;background:var(--ivory) var(--grain);pointer-events:none;visibility:hidden;backface-visibility:visible}
+  .leaf.fwd{visibility:visible;left:50%;transform-origin:left center;animation:fwd .85s cubic-bezier(.55,.05,.35,1) forwards}
+  .leaf.back{visibility:visible;left:0;transform-origin:right center;animation:back .85s cubic-bezier(.55,.05,.35,1) forwards}
+}
+@keyframes fwd{0%{transform:rotateY(0);box-shadow:0 0 0 rgba(0,0,0,0)}50%{box-shadow:0 0 40px rgba(44,34,30,.35);filter:brightness(.9)}85%{opacity:1}100%{transform:rotateY(-180deg);opacity:0}}
+@keyframes back{0%{transform:rotateY(0);box-shadow:0 0 0 rgba(0,0,0,0)}50%{box-shadow:0 0 40px rgba(44,34,30,.35);filter:brightness(.9)}85%{opacity:1}100%{transform:rotateY(180deg);opacity:0}}
+
+/* phones: one continuous reading flow, with the programme given a full screen */
+@media (max-width:899px), (max-height:559px){
+  .page{min-height:0;padding-top:44px;padding-bottom:44px}
+  .spread>.page:first-of-type,#aturcara,#rsvp{min-height:100%}
+  #bab1>.page:first-of-type{min-height:0}
+  .cover__names .amp-br{display:block}
+}
+
+/* phones held sideways */
+@media (max-height:450px){
+  #aturcara{font-size:13px;gap:.35em;padding-top:8px;padding-bottom:8px}
+  #aturcara .programme li{padding:.15em 0}
+  #aturcara .swatches i{width:1.6em;height:1.6em}
+  #aturcara .next{display:none}
+}
+
+/* short phones */
+@media (max-width:899px) and (max-height:700px){
+  .page.fit{font-size:14px;gap:.55em;padding-top:14px;padding-bottom:14px}
+}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .leaf{display:none!important}
+}
+</style>
+</head>
+<body>
+
+<!-- shared artwork -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="sprig" viewBox="0 0 100 100">
+    <path d="M50 96C49 72 52 52 50 30"/>
+    <path d="M50 74C38 72 30 64 28 54c12 1 20 8 22 20zM50 60c12-2 20-10 21-21-12 2-19 9-21 21z"/>
+    <path d="M50 74L34 60M50 60l15-15"/>
+    <circle cx="50" cy="20" r="3.5"/>
+    <path d="M50 16.5C44 8 48 3 50 3s6 5 0 13.500M53.5 20c9-6 14-2 14 0s-5 6-14 0M46.500 20c-9-6-14-2-14 0s5 6 14 0M52 23c7 7 5 12 3 13-2 0-6-4-3-13M48 23c-7 7-5 12-3 13 2 0 6-4 3-13"/>
+  </symbol>
+  <symbol id="spray" viewBox="0 0 120 120">
+    <path d="M4 116C14 70 40 32 112 8"/>
+    <path d="M18 78C4 70 4 56 8 48c10 7 14 18 10 30zM30 58c0-16 10-24 19-26 0 13-7 22-19 26zM52 38c-2-13 6-22 14-25 3 11-2 21-14 25zM30 59c14-4 24 1 28 9-11 5-22 2-28-9zM56 36c12-2 20 3 23 10-10 3-18 0-23-10z"/>
+    <circle cx="112" cy="8" r="3"/><circle cx="92" cy="22" r="2"/><circle cx="101" cy="25" r="2"/><path d="M84 18l8 4M92 14l9 11"/>
+  </symbol>
+  <symbol id="rule" viewBox="0 0 150 14">
+    <path d="M2 7h58M90 7h58M75 2l5 5-5 5-5-5zM64 7h2M84 7h2"/>
+  </symbol>
+</svg>
+
+<!-- ═════════ COVER ═════════ -->
+<section class="cover" id="cover" aria-label="Kulit buku undangan">
+  <div class="cover__frame">
+    <p class="micro">Walimatulurus</p>
+    <div class="monogram" aria-label="D dan U"><span aria-hidden="true">D<i>&amp;</i>U</span></div>
+    <h1 class="cover__names">Darwisy &amp; <span class="amp-br">Umairah</span></h1>
+    <p class="micro" data-bind="coverDate"></p>
+    <p class="guest" id="guest" hidden></p>
+    <button class="btn-open" id="openBtn" type="button">Buka Undangan</button>
+  </div>
+</section>
+
+<!-- ═════════ BOOK ═════════ -->
+<main class="stage" id="stage" inert>
+  <div class="book" id="book">
+    <div class="leaf" id="leaf" aria-hidden="true"></div>
+
+    <!-- BAB I -->
+    <section class="spread active" id="bab1" role="tabpanel" aria-labelledby="tab1">
+      <div class="page">
+        <svg class="botanical corner tl" viewBox="0 0 120 120" aria-hidden="true" style="transform:scaleY(-1)"><use href="#spray"/></svg>
+        <p class="chapter">Bab I · Kata Aluan</p>
+        <p class="arabic" lang="ar">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+        <svg class="botanical rule" aria-hidden="true"><use href="#rule"/></svg>
+        <p class="italic">Assalamualaikum Warahmatullahi Wabarakatuh</p>
+        <p style="max-width:24em">Dengan penuh rasa syukur ke hadrat Ilahi, kami</p>
+        <p style="font-weight:600;font-size:1.25em" data-bind="parents"></p>
+        <p style="max-width:24em">dengan segala hormatnya menjemput Tan&nbsp;Sri / Puan&nbsp;Sri / Dato’ / Datin / Tuan / Puan / Encik / Cik hadir ke majlis perkahwinan anakanda kami</p>
+        <svg class="botanical sprig" aria-hidden="true"><use href="#sprig"/></svg>
+      </div>
+      <svg class="deckle" viewBox="0 0 400 16" preserveAspectRatio="none" aria-hidden="true"><path fill="none" stroke="currentColor" d="M0 8l13-2 11 3 17-1 9-3 15 4 20-1 12-3 14 2 18 3 10-2 16-2 13 4 19-2 11-2 15 3 17-1 12-3 14 3 21-1 9-2 16 3 13-2 18-1 12 3 15-3 10 2 14 0 16-1"/></svg>
+      <div class="page">
+        <svg class="botanical corner br" viewBox="0 0 120 120" aria-hidden="true"><use href="#spray"/></svg>
+        <p class="chapter">Raja Sehari</p>
+        <h2 class="names"><span>Darwisy</span><span class="amp">&amp;</span><span>Umairah</span></h2>
+        <svg class="botanical rule" aria-hidden="true"><use href="#rule"/></svg>
+        <p class="italic muted" style="max-width:22em">Semoga kehadiran dan doa restu anda menyerikan lagi hari bahagia kami.</p>
+        <button class="next" type="button" data-go="1">Bab seterusnya →</button>
+      </div>
+    </section>
+
+    <!-- BAB II -->
+    <section class="spread" id="bab2" role="tabpanel" aria-labelledby="tab2">
+      <div class="page">
+        <p class="chapter">Bab II · Hari Bahagia</p>
+        <h2>Menghitung Hari</h2>
+        <div class="countdown" id="countdown" role="timer" aria-label="Kira detik ke majlis">
+          <div class="unit"><b id="cd-d">00</b><small>Hari</small></div><span class="colon">:</span>
+          <div class="unit"><b id="cd-h">00</b><small>Jam</small></div><span class="colon">:</span>
+          <div class="unit"><b id="cd-m">00</b><small>Minit</small></div><span class="colon">:</span>
+          <div class="unit"><b id="cd-s">00</b><small>Saat</small></div>
+        </div>
+        <svg class="botanical rule" aria-hidden="true"><use href="#rule"/></svg>
+        <div class="dates">
+          <p data-bind="dateText"></p>
+          <p class="italic muted" data-bind="hijriText"></p>
+          <p class="muted" data-bind="timeText"></p>
+        </div>
+        <svg class="botanical sprig" aria-hidden="true"><use href="#sprig"/></svg>
+      </div>
+      <svg class="deckle" viewBox="0 0 400 16" preserveAspectRatio="none" aria-hidden="true"><path fill="none" stroke="currentColor" d="M0 8l16-1 12-3 14 5 18-2 11-2 17 4 13-3 20 1 9 3 15-4 16 1 12 2 19-3 10 2 17 2 14-3 13 1 18 2 11-3 16 2 15 1 12-3 19 2 10 1 14-3 17 2 12 0"/></svg>
+      <div class="page fit" id="aturcara">
+        <h2>Aturcara Majlis</h2>
+        <ol class="programme" id="programme"></ol>
+        <p class="chapter">Kod Pakaian</p>
+        <ul class="swatches">
+          <li><i style="--c:#B9C7A8"></i>Sage Muda</li>
+          <li><i style="--c:#F0E4C6"></i>Krim</li>
+          <li><i style="--c:#B8944F"></i>Emas</li>
+        </ul>
+        <button class="next" type="button" data-go="2">Bab seterusnya →</button>
+      </div>
+    </section>
+
+    <!-- BAB III -->
+    <section class="spread" id="bab3" role="tabpanel" aria-labelledby="tab3">
+      <div class="page">
+        <p class="chapter">Bab III · Peta &amp; RSVP</p>
+        <h2 data-bind="venueName"></h2>
+        <p class="muted" style="max-width:22em" data-bind="venueAddress"></p>
+        <div class="map" id="map">
+          <svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Lakaran peta (hiasan)" fill="none" stroke="#8C7A6B" stroke-width="1">
+            <path d="M-5 122C60 112 100 140 170 120S270 80 325 88M-5 134C60 124 100 152 170 132S270 92 325 100M70-5l22 130-8 60M215-5l-18 112 26 78M-5 48l110-8 90 20 130-26"/>
+            <path stroke-dasharray="3 4" d="M10 10h40v22H10zM120 62h50v34h-50zM240 128h52v32h-52zM244 12h46v24h-46z"/>
+            <path stroke="#856528" fill="#F7F3EB" d="M160 92c-12-16-17-23-17-31a17 17 0 0134 0c0 8-5 15-17 31z"/>
+            <circle cx="160" cy="61" r="5" stroke="#856528"/>
+          </svg>
+        </div>
+        <div class="btn-row">
+          <a class="btn" id="gmaps" target="_blank" rel="noopener">Google Maps</a>
+          <a class="btn" id="waze" target="_blank" rel="noopener">Waze</a>
+        </div>
+        <button class="next" type="button" data-scroll="#rsvp">Isi RSVP ↓</button>
+      </div>
+      <svg class="deckle" viewBox="0 0 400 16" preserveAspectRatio="none" aria-hidden="true"><path fill="none" stroke="currentColor" d="M0 8l13-2 11 3 17-1 9-3 15 4 20-1 12-3 14 2 18 3 10-2 16-2 13 4 19-2 11-2 15 3 17-1 12-3 14 3 21-1 9-2 16 3 13-2 18-1 12 3 15-3 10 2 14 0 16-1"/></svg>
+      <div class="page" id="rsvp">
+        <form class="card" id="form">
+          <h3>Kad Balasan</h3>
+          <div><label for="f-name">Nama</label><input id="f-name" name="nama" type="text" required maxlength="80" autocomplete="name"></div>
+          <fieldset><legend>Kehadiran</legend>
+            <div class="choice">
+              <label><input type="radio" name="kehadiran" value="Hadir" required><span>Hadir</span></label>
+              <label><input type="radio" name="kehadiran" value="Tidak Hadir"><span>Tidak Hadir</span></label>
+            </div>
+          </fieldset>
+          <div><label for="f-pax">Bilangan Pax</label>
+            <select id="f-pax" name="pax"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option></select></div>
+          <div><label for="f-msg">Ucapan</label><textarea id="f-msg" name="ucapan" rows="2" maxlength="300"></textarea></div>
+          <button class="btn solid" type="submit" id="send">Hantar Balasan</button>
+          <p class="status" id="status" role="status"></p>
+        </form>
+        <button class="next" type="button" data-go="3">Bab seterusnya →</button>
+      </div>
+    </section>
+
+    <!-- BAB IV -->
+    <section class="spread" id="bab4" role="tabpanel" aria-labelledby="tab4">
+      <div class="page">
+        <svg class="botanical corner tl" viewBox="0 0 120 120" aria-hidden="true" style="transform:scaleY(-1)"><use href="#spray"/></svg>
+        <p class="chapter">Bab IV · Doa</p>
+        <p class="arabic" lang="ar" style="font-size:2em">وَخَلَقْنَاكُمْ أَزْوَاجًا</p>
+        <p class="italic" style="max-width:20em">“Dan Kami telah menciptakan kamu berpasang-pasangan.”</p>
+        <p class="chapter">Surah An-Naba’ [78:8]</p>
+        <svg class="botanical rule" aria-hidden="true"><use href="#rule"/></svg>
+        <p class="arabic" lang="ar" style="font-size:clamp(1.05em,5vw,1.35em)">بَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ</p>
+        <p class="italic muted" style="max-width:24em">Semoga Allah memberkati kamu, melimpahkan keberkatan ke atas kamu, dan menghimpunkan kamu berdua dalam kebaikan.</p>
+      </div>
+      <svg class="deckle" viewBox="0 0 400 16" preserveAspectRatio="none" aria-hidden="true"><path fill="none" stroke="currentColor" d="M0 8l16-1 12-3 14 5 18-2 11-2 17 4 13-3 20 1 9 3 15-4 16 1 12 2 19-3 10 2 17 2 14-3 13 1 18 2 11-3 16 2 15 1 12-3 19 2 10 1 14-3 17 2 12 0"/></svg>
+      <div class="page">
+        <h2>Hubungi Kami</h2>
+        <ul class="contacts" id="contacts"></ul>
+        <svg class="botanical sprig" aria-hidden="true"><use href="#sprig"/></svg>
+        <p class="names" style="font-size:2.4em"><span>Darwisy &amp; Umairah</span></p>
+        <button class="next" type="button" data-go="0">↺ Kembali ke Bab I</button>
+      </div>
+    </section>
+  </div>
+
+  <nav class="tabs" id="tabs" role="tablist" aria-label="Bab">
+    <button role="tab" id="tab1" aria-controls="bab1" aria-selected="true"  title="Kata Aluan">I<span class="sr"> Kata Aluan</span></button>
+    <button role="tab" id="tab2" aria-controls="bab2" aria-selected="false" tabindex="-1" title="Hari Bahagia">II<span class="sr"> Hari Bahagia</span></button>
+    <button role="tab" id="tab3" aria-controls="bab3" aria-selected="false" tabindex="-1" title="Peta &amp; RSVP">III<span class="sr"> Peta dan RSVP</span></button>
+    <button role="tab" id="tab4" aria-controls="bab4" aria-selected="false" tabindex="-1" title="Doa &amp; Hubungi">IV<span class="sr"> Doa dan Hubungi</span></button>
+  </nav>
+</main>
+
+<button class="audio" id="audioBtn" type="button" aria-pressed="false" aria-label="Mainkan muzik" hidden>
+  <svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6.500" cy="18" r="2.500"/><circle cx="17.500" cy="16" r="2.500"/></svg>
+  <svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6.500" cy="18" r="2.500"/><circle cx="17.500" cy="16" r="2.500"/><path d="M3 3l18 18"/></svg>
+</button>
+<p class="toast" id="toast" role="status" hidden></p>
+<audio id="music" src="./assets/goldberg-variations.mp3" loop preload="none"></audio>
+
+<script>
+/* ══════════ EDIT YOUR DETAILS HERE ══════════ */
+const CONFIG = {
+  parents:      "[NAMA IBU BAPA]",
+  // SAMPLE date: replace all five lines together. +08:00 = Malaysia time.
+  start:        "2027-06-12T11:00:00+08:00",
+  dateText:     "Sabtu, 12 Jun 2027",
+  hijriText:    "7 Muharram 1449H",
+  timeText:     "11:00 pagi – 4:00 petang",
+  coverDate:    "12 · 06 · 2027",
+  venueName:    "[NAMA DEWAN]",
+  venueAddress: "[ALAMAT PENUH MAJLIS]",
+  mapsQuery:    "",      // e.g. "Dewan ABC, Shah Alam" or "3.0738,101.5183"
+  mapEmbedUrl:  "",      // Google Maps › Share › Embed a map › the src="..." URL
+  rsvpEndpoint: "",      // Google Apps Script web app URL (see note at the bottom)
+  rsvpWhatsApp: "",      // fallback, digits only with country code: "60123456789"
+  programme: [
+    ["11:00 pagi",   "Ketibaan tetamu"],
+    ["11:30 pagi",   "Jamuan makan bermula"],
+    ["12:30 t/hari", "Ketibaan pengantin"],
+    ["1:00 petang",  "Makan beradab & doa selamat"],
+    ["4:00 petang",  "Majlis bersurai"]
+  ],
+  contacts: [   // phone: digits only with country code, e.g. "60123456789"
+    { name: "[NAMA 1]", role: "Bapa pengantin",  phone: "" },
+    { name: "[NAMA 2]", role: "Ibu pengantin",   phone: "" },
+    { name: "[NAMA 3]", role: "Wakil keluarga",  phone: "" }
+  ]
+};
+
+(() => {
+  const $ = (s, el = document) => el.querySelector(s);
+  const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+  const reduced = matchMedia("(prefers-reduced-motion: reduce)");
+  const wide = matchMedia("(min-width:900px) and (min-height:560px)");
+
+  /* ── fill text ── */
+  $$("[data-bind]").forEach(el => el.textContent = CONFIG[el.dataset.bind]);
+
+  const guest = new URLSearchParams(location.search).get("to");   // ?to=Encik+Ali
+  if (guest) {
+    const g = $("#guest");
+    g.textContent = "Kepada: " + guest.slice(0, 60);
+    g.hidden = false;
+    $("#f-name").value = guest.slice(0, 80);
+  }
+
+  CONFIG.programme.forEach(([time, what]) => {
+    const li = document.createElement("li");
+    const t = document.createElement("time"), s = document.createElement("span");
+    t.textContent = time; s.textContent = what;
+    li.append(t, s); $("#programme").append(li);
+  });
+
+  const icons = {
+    call: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 3h4l2 5-2.500 1.500a11 11 0 006 6L16 13l5 2v4a2 2 0 01-2 2A16 16 0 013 5a2 2 0 012-2z"/></svg>',
+    wa: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 21l1.600-4.700A9 9 0 1112 21a9 9 0 01-4.500-1.200z"/><path d="M8.500 8c0 4 3.500 7.500 7.500 7.500l1-1.800-2.500-1.200-1 1.200c-1.500-.6-2.600-1.700-3.200-3.200l1.200-1L10.300 7z"/></svg>'
+  };
+  const noNumber = e => { e.preventDefault(); toast("Nombor telefon belum ditetapkan."); };
+
+  CONFIG.contacts.forEach(c => {
+    const li = document.createElement("li");
+    const info = document.createElement("div");
+    const b = document.createElement("b"), small = document.createElement("small");
+    b.textContent = c.name; small.textContent = c.role;
+    info.append(b, small); li.append(info);
+    [["call", "Telefon", "tel:+" + c.phone], ["wa", "WhatsApp", "https://wa.me/" + c.phone]].forEach(([k, label, href]) => {
+      const a = document.createElement("a");
+      a.className = "round"; a.innerHTML = icons[k];
+      a.setAttribute("aria-label", label + " " + c.name);
+      a.href = c.phone ? href : "#";
+      if (k === "wa" && c.phone) { a.target = "_blank"; a.rel = "noopener"; }
+      if (!c.phone) a.addEventListener("click", noNumber);
+      li.append(a);
+    });
+    $("#contacts").append(li);
+  });
+
+  const q = encodeURIComponent(CONFIG.mapsQuery || CONFIG.venueName + " " + CONFIG.venueAddress);
+  $("#gmaps").href = "https://www.google.com/maps/search/?api=1&query=" + q;
+  $("#waze").href = "https://waze.com/ul?q=" + q + "&navigate=yes";
+  if (CONFIG.mapEmbedUrl) {
+    const f = document.createElement("iframe");
+    f.src = CONFIG.mapEmbedUrl; f.loading = "lazy"; f.title = "Peta lokasi majlis";
+    $("#map").replaceChildren(f);
+  }
+
+  /* ── countdown ── */
+  const target = new Date(CONFIG.start).getTime();
+  const pad = n => String(n).padStart(2, "0");
+  let timer;
+  function tick() {
+    const left = Math.max(0, Math.floor((target - Date.now()) / 1000));
+    $("#cd-d").textContent = pad(Math.floor(left / 86400));
+    $("#cd-h").textContent = pad(Math.floor(left / 3600) % 24);
+    $("#cd-m").textContent = pad(Math.floor(left / 60) % 60);
+    $("#cd-s").textContent = pad(left % 60);
+    if (!left) {
+      clearInterval(timer);
+      const p = document.createElement("p");
+      p.className = "italic"; p.textContent = "Hari yang dinantikan telah tiba. Alhamdulillah.";
+      $("#countdown").replaceChildren(p);
+    }
+  }
+  timer = setInterval(tick, 1000); tick();
+
+  /* ── audio ── */
+  const music = $("#music"), audioBtn = $("#audioBtn");
+  let wanted = false, toastTimer;
+  function toast(msg) {
+    const t = $("#toast");
+    t.textContent = msg; t.hidden = false;
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => t.hidden = true, 3500);
+  }
+  const syncAudio = () => {
+    const on = !music.paused;
+    audioBtn.setAttribute("aria-pressed", on);
+    audioBtn.setAttribute("aria-label", on ? "Hentikan muzik" : "Mainkan muzik");
+  };
+  function play() {
+    wanted = true;
+    music.volume = .55;
+    music.play().catch(() => { wanted = false; syncAudio(); toast("Muzik tidak dapat dimainkan."); });
+  }
+  music.addEventListener("play", syncAudio);
+  music.addEventListener("pause", syncAudio);
+  audioBtn.addEventListener("click", () => {
+    if (music.paused) play(); else { wanted = false; music.pause(); }
+  });
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) music.pause(); else if (wanted) play();
+  });
+
+  /* ── chapters ── */
+  const spreads = $$(".spread"), tabs = $$("[role=tab]"), leaf = $("#leaf");
+  let current = 0, locked = false, opened = false;
+  spreads.forEach((s, i) => s.inert = i !== 0);
+
+  function go(i, focusTab) {
+    if (i < 0 || i >= spreads.length || i === current || locked) return;
+    const dir = i > current ? "fwd" : "back";
+    const swap = () => {
+      spreads.forEach((s, n) => { s.classList.toggle("active", n === i); s.inert = n !== i; });
+      spreads[i].scrollTop = 0;
+      $$(".page", spreads[i]).forEach(p => p.scrollTop = 0);
+    };
+    tabs.forEach((t, n) => { t.setAttribute("aria-selected", n === i); t.tabIndex = n === i ? 0 : -1; });
+    if (focusTab) tabs[i].focus();
+    current = i;
+    if (reduced.matches) return swap();
+    locked = true;
+    if (wide.matches) {
+      leaf.className = "leaf " + dir;
+      setTimeout(swap, 300);
+      setTimeout(() => { leaf.className = "leaf"; locked = false; }, 870);
+    } else {
+      swap();
+      spreads[i].animate(
+        [{ transform: `translateX(${dir === "fwd" ? 22 : -22}px)` }, { transform: "none" }],
+        { duration: 450, easing: "ease-out" });
+      setTimeout(() => locked = false, 460);
+    }
+  }
+
+  tabs.forEach((t, i) => t.addEventListener("click", () => go(i)));
+  $$("[data-go]").forEach(b => b.addEventListener("click", () => go(+b.dataset.go)));
+  $$("[data-scroll]").forEach(b => b.addEventListener("click", () =>
+    $(b.dataset.scroll).scrollIntoView({ behavior: reduced.matches ? "auto" : "smooth" })));
+
+  document.addEventListener("keydown", e => {
+    if (!opened || e.target.closest("input,select,textarea")) return;
+    if (e.key === "ArrowRight") go(current + 1, e.target.matches("[role=tab]"));
+    if (e.key === "ArrowLeft")  go(current - 1, e.target.matches("[role=tab]"));
+  });
+
+  /* swipe left / right */
+  let x0 = null, y0 = 0;
+  const book = $("#book");
+  book.addEventListener("touchstart", e => {
+    x0 = e.target.closest("input,select,textarea,iframe") || e.touches.length > 1 ? null : e.touches[0].clientX;
+    y0 = e.touches[0].clientY;
+  }, { passive: true });
+  book.addEventListener("touchend", e => {
+    if (x0 === null) return;
+    const dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
+    if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.6) go(current + (dx < 0 ? 1 : -1));
+    x0 = null;
+  }, { passive: true });
+
+  /* mouse wheel turns pages on the desktop spread, once the page can't scroll further */
+  let wheel = 0, lastWheel = 0, turnedAt = 0;
+  book.addEventListener("wheel", e => {
+    if (!wide.matches || e.ctrlKey || e.target.closest("textarea,select")) return;
+    const p = e.target.closest(".page");
+    const canScroll = p && (e.deltaY > 0 ? p.scrollTop + p.clientHeight < p.scrollHeight - 2 : p.scrollTop > 0);
+    const now = Date.now();
+    if (now - lastWheel > 250) wheel = 0;
+    lastWheel = now;
+    if (canScroll || now - turnedAt < 1200) return;
+    wheel += e.deltaY;
+    if (Math.abs(wheel) > 80) { go(current + Math.sign(wheel)); wheel = 0; turnedAt = now; }
+  }, { passive: true });
+
+  /* ── open the book ── */
+  $("#openBtn").addEventListener("click", () => {
+    opened = true;
+    play();                                   // must run inside the tap for iOS/Android
+    $("#cover").classList.add("open");
+    $("#cover").inert = true;
+    $("#stage").inert = false;
+    audioBtn.hidden = false;
+    tabs[0].focus({ preventScroll: true });
+  });
+
+  /* ── RSVP ── */
+  const form = $("#form"), status = $("#status"), send = $("#send"), pax = $("#f-pax");
+  form.addEventListener("change", () => pax.disabled = form.elements.kehadiran.value === "Tidak Hadir");
+  form.addEventListener("submit", async e => {
+    e.preventDefault();
+    const nama = $("#f-name").value.trim();
+    if (!nama) { status.textContent = "Sila isi nama anda."; return; }
+    const data = {
+      nama,
+      kehadiran: form.elements.kehadiran.value,
+      pax: pax.disabled ? "0" : pax.value,
+      ucapan: $("#f-msg").value.trim()
+    };
+    if (CONFIG.rsvpEndpoint) {
+      send.disabled = true; status.textContent = "Menghantar…";
+      try {
+        const r = await fetch(CONFIG.rsvpEndpoint, { method: "POST", body: new URLSearchParams(data) });
+        if (!r.ok) throw new Error(r.status);
+        status.textContent = "Terima kasih, balasan anda telah diterima.";
+        form.reset(); pax.disabled = false;
+      } catch {
+        status.textContent = "Balasan tidak berjaya dihantar. Sila cuba lagi atau hubungi kami (Bab IV).";
+      }
+      send.disabled = false;
+    } else if (CONFIG.rsvpWhatsApp) {
+      const text = `RSVP Majlis Darwisy & Umairah\nNama: ${data.nama}\nKehadiran: ${data.kehadiran}\nPax: ${data.pax}\nUcapan: ${data.ucapan || "-"}`;
+      window.open("https://wa.me/" + CONFIG.rsvpWhatsApp + "?text=" + encodeURIComponent(text), "_blank", "noopener");
+      status.textContent = "Sila tekan “Hantar” di WhatsApp untuk melengkapkan balasan.";
+    } else {
+      status.textContent = "Pratonton sahaja: balasan belum dihantar.";
+    }
+  });
+})();
+
+/* ══════════ COLLECTING RSVPs IN GOOGLE SHEETS ══════════
+   1. New Google Sheet › Extensions › Apps Script, paste:
+
+      function doPost(e) {
+        const safe = v => /^[=+\-@]/.test(v || "") ? "'" + v : (v || "");
+        const p = e.parameter;
+        SpreadsheetApp.getActiveSpreadsheet().getSheets()[0]
+          .appendRow([new Date(), safe(p.nama), safe(p.kehadiran), safe(p.pax), safe(p.ucapan)]);
+        return ContentService.createTextOutput("ok");
+      }
+
+   2. Deploy › New deployment › Web app. Execute as: Me. Access: Anyone.
+   3. Paste the /exec URL into CONFIG.rsvpEndpoint and send one test reply.
+*/
+</script>
+</body>
+</html>
