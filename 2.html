@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2C221E">
+<meta property="og:title" content="Walimatulurus Darwisy &amp; Umairah">
+<meta property="og:description" content="Undangan majlis perkahwinan">
+<title>Darwisy &amp; Umairah · Undangan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri&family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ivory:#F7F3EB; --espresso:#2C221E; --gold:#B8944F; --taupe:#8C7A6B;
+  --gold-ink:#856528; --taupe-ink:#6F5F52; --line:rgba(184,148,79,.45);
+  --olive:#5b5b42;
+  --serif:"Cormorant Garamond",Georgia,serif; --caps:"Cinzel",Georgia,serif;
+  --script:"Pinyon Script",cursive; --arabic:"Amiri","Traditional Arabic",serif;
+  --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .27 0 0 0 0 .2 0 0 0 .16 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden;overscroll-behavior:none}
+body{background:#1d1613 radial-gradient(ellipse at 50% 40%,#4b3a31,#1d1613 72%);color:var(--espresso);font-family:var(--serif);line-height:1.35;-webkit-font-smoothing:antialiased}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+svg{display:block}
+
+.stage{position:fixed;top:0;left:0;width:100%;height:100vh;height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px}
+.shift{transition:transform .6s ease}
+#book{position:relative;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;filter:drop-shadow(0 18px 24px rgba(0,0,0,.45))}
+#book input,#book textarea{user-select:text;-webkit-user-select:text}
+
+/* ───────── Pages ───────── */
+.pg{background:var(--ivory) var(--grain);overflow:hidden;font-size:var(--fs,16px)}
+.stf__item:not(.--hard).--right{box-shadow:inset 26px 0 30px -24px rgba(44,34,30,.45),inset -2px 0 0 rgba(140,122,107,.25)}
+.stf__item:not(.--hard).--left{box-shadow:inset -26px 0 30px -24px rgba(44,34,30,.45),inset 2px 0 0 rgba(140,122,107,.25)}
+.in{position:relative;width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:.65em;padding:1.5em 1.6em}
+.in>*{flex-shrink:0}
+h2{font-weight:500;font-size:1.75em;line-height:1.1}
+.chapter{font-family:var(--caps);font-size:.66em;letter-spacing:.28em;text-transform:uppercase;color:var(--gold-ink)}
+.muted{color:var(--taupe-ink)}
+.italic{font-style:italic}
+.arabic{font-family:var(--arabic);font-size:1.6em;line-height:1.8;direction:rtl}
+.art{color:var(--taupe);fill:none;stroke:currentColor;stroke-width:1;stroke-linecap:round;stroke-linejoin:round}
+.rule{width:9em;height:.9em;color:var(--gold)}
+.sprig{width:3.6em;height:3.6em}
+.corner{position:absolute;width:24%;opacity:.5;pointer-events:none}
+.corner.tl{top:2px;left:2px;transform:scaleY(-1)}
+.corner.br{bottom:2px;right:2px;transform:rotate(180deg)}
+.folio{position:absolute;bottom:.8em;font-family:var(--caps);font-size:.6em;letter-spacing:.2em;color:var(--taupe-ink)}
+
+/* Covers */
+.cover{background-color:var(--olive);color:var(--ivory);
+  background-image:var(--grain),
+    repeating-linear-gradient(0deg,rgba(255,245,220,.06) 0 1px,transparent 1px 3px),
+    repeating-linear-gradient(90deg,rgba(0,0,0,.1) 0 1px,transparent 1px 3px),
+    radial-gradient(ellipse at 45% 40%,#6c6b4f,#4a4a35 85%);
+  border-radius:3px}
+.cover .in::before{content:"";position:absolute;inset:1em;border:1px solid var(--gold);outline:1px solid var(--line);outline-offset:-6px;box-shadow:inset 0 1px 2px rgba(0,0,0,.5),0 1px 0 rgba(255,240,205,.18);pointer-events:none}
+.cover .chapter{color:#e2cb98}
+.seal{width:7.4em;height:7.4em;border-radius:48% 52% 50% 50%/52% 48% 52% 48%;display:grid;place-items:center;
+  background:radial-gradient(circle at 35% 30%,#d9bd7c,#a5813d 55%,#765a27);
+  box-shadow:0 .35em .8em rgba(0,0,0,.4),inset 0 0 0 .45em rgba(255,235,185,.14),inset 0 .15em .3em rgba(255,245,215,.5)}
+.seal span{font-family:var(--caps);font-size:1.6em;color:#4a3712;text-shadow:0 1px 0 rgba(255,236,190,.55)}
+.seal i{font-family:var(--script);font-style:normal;font-size:1.25em}
+.cover h1{font-family:var(--script);font-weight:400;font-size:2.9em;line-height:1.1;text-shadow:0 -1px 1px rgba(0,0,0,.4)}
+.prompt{font-style:italic;font-size:1.05em;color:#efe6d0;animation:breathe 3s ease-in-out infinite}
+@keyframes breathe{50%{opacity:.5}}
+
+/* Couple */
+.portrait{position:relative;width:8.8em;height:11.2em;border-radius:50%;border:1px solid var(--gold);padding:.4em;flex:none}
+.portrait div{position:relative;width:100%;height:100%;border-radius:50%;overflow:hidden;background:#ece4d5;display:grid;place-items:center}
+.portrait svg{width:4em;height:4em}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;-webkit-user-drag:none;pointer-events:none}
+.names{font-family:var(--script);font-weight:400;font-size:3.3em;line-height:.98}
+.names span{display:block;padding:0 .25em;
+  background:linear-gradient(105deg,#7d5f26 20%,#a98842 38%,#ead59d 50%,#a98842 62%,#76591f 80%);background-size:250% 100%;
+  -webkit-background-clip:text;background-clip:text;color:transparent;animation:foil 7s ease-in-out infinite}
+.names .amp{font-size:.6em}
+@keyframes foil{0%,100%{background-position:100% 0}50%{background-position:0 0}}
+
+/* Countdown */
+.countdown{display:flex;justify-content:center;align-items:flex-start;gap:.3em}
+.unit{min-width:3.4em}
+.unit b{display:block;font-weight:500;font-size:2.25em;line-height:1;font-variant-numeric:lining-nums tabular-nums}
+.unit small{font-family:var(--caps);font-size:.55em;letter-spacing:.16em;color:var(--taupe-ink);text-transform:uppercase}
+.colon{font-size:1.6em;color:var(--gold)}
+.big{font-size:1.3em;font-weight:600}
+.swatches{display:flex;gap:1.3em;list-style:none}
+.swatches li{display:flex;flex-direction:column;align-items:center;gap:.4em;font-size:.82em}
+.swatches i{width:2.3em;height:2.3em;border-radius:50%;background:var(--c);box-shadow:inset 0 2px 4px rgba(44,34,30,.22),0 0 0 2px var(--ivory),0 0 0 3px var(--line)}
+
+/* Itinerary */
+.programme{list-style:none;width:100%;max-width:21em}
+.programme li{display:flex;flex-direction:column;align-items:center;padding:.65em 0;border-bottom:1px dotted var(--line)}
+.programme time{font-family:var(--caps);font-size:.7em;letter-spacing:.14em;color:var(--gold-ink)}
+.programme span{font-size:1.25em}
+
+/* Map, buttons */
+.map{width:100%;max-width:22em;aspect-ratio:16/10;border:1px solid var(--line);padding:4px;background:#fbf8f2}
+.map svg,.map iframe{width:100%;height:100%;border:0}
+.row{display:flex;gap:.7em;flex-wrap:wrap;justify-content:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:.5em 1.4em;border:1px solid var(--gold);font-family:var(--caps);font-size:.68em;letter-spacing:.18em;text-transform:uppercase}
+.btn:hover,.btn.solid{background:var(--espresso);border-color:var(--espresso);color:var(--ivory)}
+.btn:disabled{opacity:.55;cursor:wait}
+.link{font-family:var(--caps);font-size:.66em;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-ink);padding:.6em .3em;border-bottom:1px solid var(--line)}
+
+/* Reply card */
+.card{width:100%;max-width:23em;background:#fcfaf5;border:1px solid var(--line);outline:1px solid var(--line);outline-offset:-5px;box-shadow:0 6px 18px rgba(44,34,30,.14);padding:1em 1.2em;display:flex;flex-direction:column;gap:.5em;text-align:left;cursor:auto}
+.card h2{text-align:center;font-size:1.5em}
+.card label,.card legend{display:block;font-family:var(--caps);font-size:.58em;letter-spacing:.18em;text-transform:uppercase;color:var(--taupe-ink)}
+.card input[type=text],.card select,.card textarea{display:block;width:100%;background:transparent;border:0;border-bottom:1px solid var(--taupe);border-radius:0;font-size:16px;line-height:1.25;padding:2px}
+.card textarea{resize:none;height:2.7em}
+fieldset{border:0}
+.choice{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:3px}
+.card .choice label{position:relative;font:inherit;letter-spacing:0;text-transform:none;color:var(--espresso)}
+.choice input{position:absolute;opacity:0}
+.choice span{display:block;text-align:center;padding:.4em 2px;border:1px solid var(--line)}
+.choice input:checked+span{background:var(--espresso);border-color:var(--espresso);color:var(--ivory)}
+.choice input:focus-visible+span{outline:2px solid var(--gold)}
+.card .btn{font-size:.65em}
+.card .btn.solid{min-height:42px}
+.confirm{align-items:center;text-align:center;padding:2.2em 1.2em}
+[hidden]{display:none!important}
+
+/* Contacts */
+.contacts{list-style:none;width:100%;max-width:23em}
+.contacts li{display:flex;align-items:center;gap:8px;text-align:left;padding:.4em 0;border-bottom:1px solid var(--line)}
+.contacts div{flex:1;min-width:0}
+.contacts b{display:block;font-weight:600}
+.contacts small{color:var(--taupe-ink)}
+.round{width:40px;height:40px;flex:none;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold-ink)}
+.round:hover{background:var(--espresso);color:var(--ivory)}
+.round svg{width:18px;height:18px}
+
+/* ───────── Controls ───────── */
+nav{display:flex;align-items:center;gap:2px;height:46px;margin-right:0}
+nav button{min-width:40px;height:44px;font-family:var(--caps);font-size:.82rem;letter-spacing:.08em;color:#cbb99a;border-bottom:1px solid transparent}
+nav button[aria-current=true]{color:#f0d9a4;border-color:var(--gold)}
+nav .arrow{font-family:var(--serif);font-size:1.9rem;line-height:1;padding-bottom:4px}
+nav button:disabled{opacity:.25;cursor:default}
+.audio{position:fixed;z-index:20;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));width:44px;height:44px;border-radius:50%;border:1px solid var(--gold);background:var(--espresso);color:#e4cd9c;display:grid;place-items:center;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.audio svg{width:20px;height:20px}
+.audio[aria-pressed=false] .slash{display:block}
+.audio .slash{display:none}
+.toast{position:fixed;z-index:25;right:12px;bottom:64px;max-width:260px;background:var(--espresso);color:var(--ivory);border:1px solid var(--gold);padding:8px 12px}
+.rotate{display:none}
+
+@media (max-width:559px){
+  .stage{justify-content:flex-start;padding-top:10px}
+  .shift{margin-top:auto}
+  nav{margin:auto auto calc(10px + env(safe-area-inset-bottom)) 6px;align-self:flex-start}
+  nav button{min-width:38px}
+  nav .arrow{min-width:44px}
+}
+@media (max-width:359px){ nav button{min-width:32px} nav .arrow{min-width:38px} .audio{right:6px} }
+
+@media (orientation:landscape) and (max-height:480px) and (pointer:coarse){
+  .rotate{display:grid;place-items:center;position:fixed;inset:0;z-index:50;background:var(--espresso);color:var(--ivory);text-align:center;padding:24px;font-size:1.3rem}
+}
+
+/* If the page-flip library cannot load, show the pages as a simple list */
+.nolib,.nolib body{overflow:auto;height:auto}
+.nolib .stage{position:static;height:auto;padding:16px}
+.nolib #book{width:min(100%,460px);filter:none;touch-action:auto;user-select:text}
+.nolib .pg{min-height:600px;display:flex;margin-bottom:12px}
+.nolib .in{height:auto;flex:1}
+.nolib nav{display:none}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="sprig" viewBox="0 0 100 100">
+    <path d="M50 96C49 72 52 52 50 30M50 74C38 72 30 64 28 54c12 1 20 8 22 20zM50 60c12-2 20-10 21-21-12 2-19 9-21 21zM50 74L34 60M50 60l15-15"/>
+    <circle cx="50" cy="20" r="3.5"/>
+    <path d="M50 16.5C44 8 48 3 50 3s6 5 0 13.5M53.5 20c9-6 14-2 14 0s-5 6-14 0M46.5 20c-9-6-14-2-14 0s5 6 14 0M52 23c7 7 5 12 3 13-2 0-6-4-3-13M48 23c-7 7-5 12-3 13 2 0 6-4 3-13"/>
+  </symbol>
+  <symbol id="spray" viewBox="0 0 120 120">
+    <path d="M4 116C14 70 40 32 112 8M18 78C4 70 4 56 8 48c10 7 14 18 10 30zM30 58c0-16 10-24 19-26 0 13-7 22-19 26zM52 38c-2-13 6-22 14-25 3 11-2 21-14 25zM30 59c14-4 24 1 28 9-11 5-22 2-28-9zM56 36c12-2 20 3 23 10-10 3-18 0-23-10zM84 18l8 4M92 14l9 11"/>
+    <circle cx="112" cy="8" r="3"/><circle cx="92" cy="22" r="2"/><circle cx="101" cy="25" r="2"/>
+  </symbol>
+  <symbol id="rule" viewBox="0 0 150 14"><path d="M2 7h58M90 7h58M75 2l5 5-5 5-5-5zM64 7h2M84 7h2"/></symbol>
+</svg>
+
+<main class="stage">
+  <div class="shift" id="shift">
+  <div id="book">
+
+    <!-- 0 · FRONT COVER -->
+    <div class="pg cover" data-density="hard">
+      <div class="in">
+        <p class="chapter">Walimatulurus</p>
+        <div class="seal" role="img" aria-label="D dan U"><span aria-hidden="true">D<i>&amp;</i>U</span></div>
+        <h1>Darwisy<br>&amp; Umairah</h1>
+        <p class="chapter" data-bind="coverDate"></p>
+        <p class="prompt">Selak atau tekan untuk membuka</p>
+      </div>
+    </div>
+
+    <!-- 1 · ENDPAPER -->
+    <div class="pg" data-density="soft">
+      <div class="in">
+        <svg class="art corner tl" viewBox="0 0 120 120" aria-hidden="true"><use href="#spray"/></svg>
+        <svg class="art corner br" viewBox="0 0 120 120" aria-hidden="true"><use href="#spray"/></svg>
+        <p class="chapter">Undangan Khas</p>
+        <p class="italic muted">Dipersembahkan kepada</p>
+        <p class="big" id="guest" style="max-width:100%;overflow-wrap:anywhere">Tuan / Puan yang dihormati</p>
+        <svg class="art rule" aria-hidden="true"><use href="#rule"/></svg>
+        <p class="italic muted" style="max-width:17em">Selak helaian ini, atau tarik penjurunya, untuk membaca.</p>
+      </div>
+    </div>
+
+    <!-- 2 · KATA ALUAN -->
+    <div class="pg" data-density="soft">
+      <div class="in">
+        <p class="chapter">Bab I · Kata Aluan</p>
+        <p class="arabic" lang="ar">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+        <svg class="art rule" aria-hidden="true"><use href="#rule"/></svg>
+        <p class="italic">Assalamualaikum Warahmatullahi Wabarakatuh</p>
+        <p>Dengan penuh rasa syukur ke hadrat Ilahi, kami</p>
+        <p class="big" data-bind="parents"></p>
+        <p style="max-width:22em">dengan segala hormatnya menjemput Tan&nbsp;Sri / Puan&nbsp;Sri / Dato’ / Datin / Tuan / Puan / Encik / Cik hadir ke majlis perkahwinan anakanda kami</p>
+        <svg class="art sprig" aria-hidden="true"><use href="#sprig"/></svg>
+      </div>
+    </div>
+
+    <!-- 3 · MEMPELAI -->
+    <div class="pg" data-density="soft">
+      <div class="in">
+        <p class="chapter">Mempelai</p>
+        <div class="portrait">
+          <div>
+            <svg class="art" aria-label="Ruang potret pengantin" role="img"><use href="#sprig"/></svg>
+            <img src="./assets/couple.jpg" alt="Potret Darwisy dan Umairah" draggable="false" onerror="this.remove()">
+          </div>
+        </div>
+        <h2 class="names"><span>Darwisy</span><span class="amp">&amp;</span><span>Umairah</span></h2>
+      </div>
+    </div>
+
+    <!-- 4 · HARI BAHAGIA -->
+    <div class="pg" data-density="soft">
+      <div class="in">
+        <p class="chapter">Bab II · Hari Bahagia</p>
+        <div class="countdown" id="countdown" role="timer" aria-label="Kira detik ke majlis">
+          <div class="unit"><b id="cd-d">00</b><small>Hari</small></div><span class="colon">:</span>
+          <div class="unit"><b id="cd-h">00</b><small>Jam</small></div><span class="colon">:</span>
+          <div class="unit"><b id="cd-m">00</b><small>Minit</small></div><span class="colon">:</span>
+          <div class="unit"><b id="cd-s">00</b><small>Saat</small></div>
+        </div>
+        <svg class="art rule" aria-hidden="true"><use href="#rule"/></svg>
+        <div>
+          <p class="big" data-bind="dateText"></p>
+          <p class="italic muted" data-bind="hijriText"></p>
+          <p class="muted" data-bind="timeText"></p>
+        </div>
+        <div>
+          <p class="chapter">Tempat</p>
+          <p class="big" data-bind="venueName"></p>
+        </div>
+        <p class="chapter">Kod Pakaian</p>
+        <ul class="swatches">
+          <li><i style="--c:#B9C7A8"></i>Sage Muda</li>
+          <li><i style="--c:#F0E4C6"></i>Krim</li>
+          <li><i style="--c:#B8944F"></i>Emas</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 5 · ATURCARA -->
+    <div class="pg" data-density="soft">
+      <div class="in">
+        <svg class="art corner tl" viewBox="0 0 120 120" aria-hidden="true"><use href="#spray"/></svg>
+        <h2>Aturcara Majlis</h2>
+        <svg class="art rule" aria-hidden="true"><use href="#rule"/></svg>
+        <ol class="programme" id="programme"></ol>
+        <svg class="art sprig" aria-hidden="true"><use href="#sprig"/></svg>
+      </div>
+    </div>
+
+    <!-- 6 · LOKASI -->
+    <div class="pg" data-density="soft">
+      <div class="in">
+        <p class="chapter">Bab III · Lokasi &amp; Peta</p>
+        <h2 data-bind="venueName"></h2>
+        <p class="muted" style="max-width:20em" data-bind="venueAddress"></p>
+        <div class="map" id="map">
+          <svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Lakaran peta (hiasan)" fill="none" stroke="#8C7A6B" stroke-width="1">
+            <path d="M-5 135C60 125 100 153 170 133S270 93 325 101M-5 147C60 137 100 165 170 145S270 105 325 113M70-5l22 145-8 70M215-5l-18 125 26 88M-5 55l110-8 90 20 130-26"/>
+            <path stroke-dasharray="3 4" d="M10 12h40v24H10zM120 70h50v36h-50zM240 142h52v34h-52zM244 14h46v26h-46z"/>
+            <path stroke="#856528" fill="#F7F3EB" d="M160 103c-12-16-17-23-17-31a17 17 0 0134 0c0 8-5 15-17 31z"/><circle cx="160" cy="72" r="5" stroke="#856528"/>
+          </svg>
+        </div>
+        <div class="row">
+          <a class="btn" id="gmaps" target="_blank" rel="noopener">Google Maps</a>
+          <a class="btn" id="waze" target="_blank" rel="noopener">Waze</a>
+        </div>
+        <button class="link" type="button" data-go="7">Isi RSVP →</button>
+      </div>
+    </div>
+
+    <!-- 7 · RSVP -->
+    <div class="pg" data-density="soft">
+      <div class="in">
+        <form class="card interactive" id="form">
+          <h2>Kad Balasan</h2>
+          <div><label for="f-name">Nama</label><input id="f-name" name="nama" type="text" required maxlength="80" autocomplete="name"></div>
+          <fieldset><legend>Kehadiran</legend>
+            <div class="choice">
+              <label><input type="radio" name="kehadiran" value="Hadir" required><span>Hadir</span></label>
+              <label><input type="radio" name="kehadiran" value="Tidak Hadir"><span>Tidak Hadir</span></label>
+            </div>
+          </fieldset>
+          <div><label for="f-pax">Bilangan Pax</label><select id="f-pax" name="pax"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option></select></div>
+          <div><label for="f-msg">Ucapan</label><textarea id="f-msg" name="ucapan" maxlength="300"></textarea></div>
+          <button class="btn solid" type="submit" id="send">Hantar Balasan</button>
+          <p class="italic" id="status" role="alert" hidden></p>
+        </form>
+        <div class="card confirm interactive" id="confirm" role="status" hidden>
+          <svg class="art sprig" aria-hidden="true"><use href="#sprig"/></svg>
+          <h2 id="confirm-title"></h2>
+          <p id="confirm-text"></p>
+          <button class="link" type="button" id="again">Ubah balasan</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 8 · DOA & HUBUNGI -->
+    <div class="pg" data-density="soft">
+      <div class="in">
+        <p class="chapter">Bab IV · Doa</p>
+        <p class="arabic" lang="ar">وَخَلَقْنَاكُمْ أَزْوَاجًا</p>
+        <p class="italic">“Dan Kami telah menciptakan kamu berpasang-pasangan.”</p>
+        <p class="chapter">Surah An-Naba’ [78:8]</p>
+        <svg class="art rule" aria-hidden="true"><use href="#rule"/></svg>
+        <h2>Hubungi Kami</h2>
+        <ul class="contacts" id="contacts"></ul>
+      </div>
+    </div>
+
+    <!-- 9 · BACK COVER -->
+    <div class="pg cover" data-density="hard">
+      <div class="in">
+        <div class="seal" role="img" aria-label="D dan U"><span aria-hidden="true">D<i>&amp;</i>U</span></div>
+        <p class="chapter">2027</p>
+      </div>
+    </div>
+  </div>
+  </div>
+
+  <nav id="nav" aria-label="Navigasi buku">
+    <button class="arrow" id="prev" type="button" aria-label="Halaman sebelumnya">‹</button>
+    <button type="button" data-tab="2" aria-label="Bab I, Kata Aluan">I</button>
+    <button type="button" data-tab="4" aria-label="Bab II, Hari Bahagia">II</button>
+    <button type="button" data-tab="6" aria-label="Bab III, Lokasi dan RSVP">III</button>
+    <button type="button" data-tab="8" aria-label="Bab IV, Doa dan Hubungi">IV</button>
+    <button class="arrow" id="next" type="button" aria-label="Halaman seterusnya">›</button>
+  </nav>
+</main>
+
+<button class="audio" id="audioBtn" type="button" aria-pressed="false" aria-label="Mainkan muzik">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/><path class="slash" d="M3 3l18 18"/></svg>
+</button>
+<p class="toast" id="toast" role="status" hidden></p>
+<div class="rotate">Sila pusingkan telefon anda ke posisi menegak.</div>
+<audio id="music" src="./assets/goldberg-variations.mp3" loop preload="none"></audio>
+
+<script src="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.js"></script>
+<script>
+/* ══════════ EDIT YOUR DETAILS HERE ══════════ */
+const CONFIG = {
+  parents:      "[NAMA IBU BAPA]",
+  // SAMPLE date: replace these lines together. +08:00 = Malaysia time.
+  start:        "2027-06-12T11:00:00+08:00",
+  dateText:     "Sabtu, 12 Jun 2027",
+  hijriText:    "7 Muharram 1449H",
+  timeText:     "11:00 pagi – 4:00 petang",
+  coverDate:    "12 · 06 · 2027",
+  venueName:    "[NAMA DEWAN]",
+  venueAddress: "[ALAMAT PENUH MAJLIS]",
+  mapsQuery:    "",   // e.g. "Dewan ABC, Shah Alam" or "3.0738,101.5183"
+  mapEmbedUrl:  "",   // Google Maps › Share › Embed a map › the src="..." URL
+  rsvpEndpoint: "",   // Google Apps Script web app URL (see note at the bottom)
+  rsvpWhatsApp: "",   // alternative, digits with country code: "60123456789"
+  programme: [
+    ["11:00 pagi",   "Ketibaan Tetamu"],
+    ["12:00 t/hari", "Ketibaan Pengantin"],
+    ["12:30 t/hari", "Jamuan Makan"],
+    ["4:00 petang",  "Majlis Bersurai"]
+  ],
+  contacts: [   // phone: digits with country code, e.g. "60123456789"
+    { name: "[NAMA 1]", role: "Bapa pengantin", phone: "" },
+    { name: "[NAMA 2]", role: "Ibu pengantin",  phone: "" },
+    { name: "[NAMA 3]", role: "Wakil keluarga", phone: "" }
+  ]
+};
+
+(() => {
+  const $ = (s, el = document) => el.querySelector(s);
+  const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+  const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* ───── content ───── */
+  $$("[data-bind]").forEach(el => el.textContent = CONFIG[el.dataset.bind]);
+  const guest = new URLSearchParams(location.search).get("to");   // ?to=Encik+Ali
+  if (guest) {
+    $("#guest").textContent = guest.slice(0, 60);
+    $("#f-name").value = guest.slice(0, 80);
+  }
+  CONFIG.programme.forEach(([time, what]) => {
+    const li = document.createElement("li");
+    const t = document.createElement("time"), s = document.createElement("span");
+    t.textContent = time; s.textContent = what;
+    li.append(t, s); $("#programme").append(li);
+  });
+
+  let toastTimer;
+  function toast(msg) {
+    const t = $("#toast");
+    t.textContent = msg; t.hidden = false;
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => t.hidden = true, 3500);
+  }
+
+  const icons = {
+    call: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 006 6L16 13l5 2v4a2 2 0 01-2 2A16 16 0 013 5a2 2 0 012-2z"/></svg>',
+    wa: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 21l1.6-4.7A9 9 0 1112 21a9 9 0 01-4.5-1.2z"/><path d="M8.5 8c0 4 3.5 7.5 7.5 7.5l1-1.8-2.5-1.2-1 1.2c-1.5-.6-2.6-1.7-3.2-3.2l1.2-1L10.3 7z"/></svg>'
+  };
+  CONFIG.contacts.forEach(c => {
+    const li = document.createElement("li"), info = document.createElement("div");
+    const b = document.createElement("b"), small = document.createElement("small");
+    b.textContent = c.name; small.textContent = c.role;
+    info.append(b, small); li.append(info);
+    [["call", "Telefon", "tel:+" + c.phone], ["wa", "WhatsApp", "https://wa.me/" + c.phone]].forEach(([k, label, href]) => {
+      const a = document.createElement("a");
+      a.className = "round"; a.innerHTML = icons[k];
+      a.setAttribute("aria-label", label + " " + c.name);
+      a.href = c.phone ? href : "#";
+      if (k === "wa" && c.phone) { a.target = "_blank"; a.rel = "noopener"; }
+      if (!c.phone) a.addEventListener("click", e => { e.preventDefault(); toast("Nombor telefon belum ditetapkan."); });
+      li.append(a);
+    });
+    $("#contacts").append(li);
+  });
+
+  const q = encodeURIComponent(CONFIG.mapsQuery || CONFIG.venueName + " " + CONFIG.venueAddress);
+  $("#gmaps").href = "https://www.google.com/maps/search/?api=1&query=" + q;
+  $("#waze").href = "https://waze.com/ul?q=" + q + "&navigate=yes";
+  if (CONFIG.mapEmbedUrl) {
+    const f = document.createElement("iframe");
+    f.src = CONFIG.mapEmbedUrl; f.loading = "lazy"; f.title = "Peta lokasi majlis";
+    $("#map").classList.add("interactive");
+    $("#map").replaceChildren(f);
+  }
+
+  /* ───── countdown ───── */
+  const target = new Date(CONFIG.start).getTime();
+  const pad = n => String(n).padStart(2, "0");
+  let timer;
+  function tick() {
+    const left = Math.max(0, Math.floor((target - Date.now()) / 1000));
+    $("#cd-d").textContent = pad(Math.floor(left / 86400));
+    $("#cd-h").textContent = pad(Math.floor(left / 3600) % 24);
+    $("#cd-m").textContent = pad(Math.floor(left / 60) % 60);
+    $("#cd-s").textContent = pad(left % 60);
+    if (!left) {
+      clearInterval(timer);
+      const p = document.createElement("p");
+      p.className = "italic"; p.textContent = "Hari yang dinantikan telah tiba. Alhamdulillah.";
+      $("#countdown").replaceChildren(p);
+    }
+  }
+  timer = setInterval(tick, 1000); tick();
+
+  /* ───── music ───── */
+  const music = $("#music"), audioBtn = $("#audioBtn");
+  let started = false, wanted = false, warned = false, fade;
+  const sync = () => {
+    audioBtn.setAttribute("aria-pressed", !music.paused);
+    audioBtn.setAttribute("aria-label", music.paused ? "Mainkan muzik" : "Hentikan muzik");
+  };
+  function play() {
+    wanted = true;
+    music.volume = 0;
+    music.play().then(() => {
+      started = true;
+      clearInterval(fade);
+      fade = setInterval(() => {
+        music.volume = Math.min(.55, music.volume + .04);
+        if (music.volume >= .55) clearInterval(fade);
+      }, 150);
+    }).catch(err => {
+      sync();
+      if (err.name !== "NotAllowedError" && !warned) { warned = true; toast("Muzik tidak dapat dimainkan."); }
+    });
+  }
+  music.addEventListener("play", sync);
+  music.addEventListener("pause", sync);
+  audioBtn.addEventListener("click", () => {
+    started = true;
+    if (music.paused) play(); else { wanted = false; music.pause(); }
+  });
+  /* first tap, drag or key press on the book or its controls starts the music */
+  ["pointerup", "touchend", "click", "keydown"].forEach(type =>
+    document.addEventListener(type, e => {
+      if (!started && !warned && !audioBtn.contains(e.target)) play();
+    }, true));
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) music.pause(); else if (wanted) play();
+  });
+
+  /* ───── RSVP ───── */
+  const form = $("#form"), status = $("#status"), send = $("#send"), pax = $("#f-pax");
+  form.addEventListener("change", () => pax.disabled = form.elements.kehadiran.value === "Tidak Hadir");
+  function confirmReply(title, text) {
+    $("#confirm-title").textContent = title;
+    $("#confirm-text").textContent = text;
+    document.activeElement.blur();
+    form.hidden = true; $("#confirm").hidden = false;
+  }
+  $("#again").addEventListener("click", () => { $("#confirm").hidden = true; form.hidden = false; });
+  form.addEventListener("submit", async e => {
+    e.preventDefault();
+    status.hidden = true;
+    const data = {
+      nama: $("#f-name").value.trim(),
+      kehadiran: form.elements.kehadiran.value,
+      pax: pax.disabled ? "0" : pax.value,
+      ucapan: $("#f-msg").value.trim()
+    };
+    const fail = msg => { status.textContent = msg; status.hidden = false; };
+    if (!data.nama) return fail("Sila isi nama anda.");
+    if (CONFIG.rsvpEndpoint) {
+      send.disabled = true;
+      try {
+        const r = await fetch(CONFIG.rsvpEndpoint, { method: "POST", body: new URLSearchParams(data) });
+        if (!r.ok) throw new Error(r.status);
+        confirmReply("Terima Kasih", "Balasan anda telah diterima, " + data.nama + ".");
+      } catch {
+        fail("Tidak berjaya dihantar. Sila cuba lagi.");
+      }
+      send.disabled = false;
+    } else if (CONFIG.rsvpWhatsApp) {
+      const text = `RSVP Majlis Darwisy & Umairah\nNama: ${data.nama}\nKehadiran: ${data.kehadiran}\nPax: ${data.pax}\nUcapan: ${data.ucapan || "-"}`;
+      window.open("https://wa.me/" + CONFIG.rsvpWhatsApp + "?text=" + encodeURIComponent(text), "_blank", "noopener");
+      confirmReply("Satu Langkah Lagi", "Tekan “Hantar” di WhatsApp untuk melengkapkan balasan.");
+    } else {
+      confirmReply("Pratonton", "Balasan belum dihantar kerana penerima RSVP belum ditetapkan.");
+    }
+  });
+
+  /* ═════════ THE BOOK ═════════ */
+  if (!window.St) { document.documentElement.classList.add("nolib"); audioBtn.blur(); return; }
+
+  const book = $("#book"), shift = $("#shift"), pages = $$(".pg", book);
+  const LAST = pages.length - 1;
+
+  /* page size from the screen: two pages on wide screens, one on narrow ones */
+  function measure() {
+    const W = innerWidth, H = innerHeight;
+    const two = W > H && W >= 700 && H >= 480;
+    let pw, ph;
+    if (two) {
+      ph = Math.min(H - 90, 760);
+      pw = Math.floor(Math.min(ph * .72, (Math.min(W, 1180) - 140) / 2));
+      ph = Math.floor(Math.min(ph, pw * 1.6));
+    } else {
+      pw = Math.floor(Math.min(W - 24, 470, (H - 74) * .72));
+      pw = Math.max(pw, Math.min(W - 24, 296));
+      ph = Math.floor(Math.min(H - 74, pw * 1.9));
+    }
+    return { two, pw, ph, fs: Math.min(ph / 37, pw / 22.5, 18) };
+  }
+  let dim = measure();
+  function sizeBox() {
+    book.style.width = (dim.two ? dim.pw * 2 : dim.pw) + "px";
+    book.style.height = dim.ph + "px";
+    book.style.setProperty("--fs", dim.fs + "px");
+  }
+  /* the library chooses one or two pages by comparing the box width with 2 × minWidth */
+  const limits = () => ({
+    width: dim.pw, height: dim.ph,
+    minWidth: dim.two ? dim.pw * .9 : dim.pw * .75, maxWidth: dim.pw,
+    minHeight: dim.ph, maxHeight: dim.ph
+  });
+  sizeBox();
+
+  const flip = new St.PageFlip(book, {
+    ...limits(),
+    size: "stretch", autoSize: false, usePortrait: true, showCover: true,
+    drawShadow: !reduced, maxShadowOpacity: .45,
+    flippingTime: reduced ? 150 : 900,
+    mobileScrollSupport: true, swipeDistance: 30,
+    showPageCorners: false            // handled below, so corners never curl over a button
+  });
+  const fit = () => { book.style.minWidth = "0"; book.style.minHeight = "0"; };
+  flip.loadFromHTML(pages);
+  fit();
+
+  /* On a single page the spine is the screen edge, so the library's own release rule
+     needs a drag right across the phone. Turn after about a third to a half instead. */
+  const ctl = flip.getFlipController(), release = ctl.stopMove.bind(ctl);
+  ctl.stopMove = () => {
+    const calc = ctl.getCalculation();
+    if (!calc || flip.getOrientation() !== "portrait" || ctl.getState() !== "user_fold") return release();
+    const pos = calc.getPosition(), { pageWidth, height } = flip.getBoundsRect();
+    const y = calc.getCorner() === "bottom" ? height : 0;
+    const turn = pos.x <= (calc.getDirection() === 0 ? pageWidth * .45 : -pageWidth * .35);
+    ctl.animateFlippingTo(pos, { x: turn ? -pageWidth : pageWidth, y }, turn);
+  };
+
+  const index = () => flip.getCurrentPageIndex();
+  const isTwo = () => flip.getOrientation() === "landscape";
+
+  function refresh() {
+    const i = index(), seen = isTwo() && i % 2 ? i + 1 : i;
+    const tabs = $$("[data-tab]");
+    const active = [...tabs].reverse().find(t => seen >= +t.dataset.tab && i < LAST);
+    tabs.forEach(t => t.setAttribute("aria-current", t === active));
+    $("#prev").disabled = i === 0;
+    $("#next").disabled = i === LAST;
+    // keep a closed book centred
+    const dx = isTwo() ? (i === 0 ? -dim.pw / 2 : i === LAST ? dim.pw / 2 : 0) : 0;
+    shift.style.transform = `translateX(${dx}px)`;
+  }
+  flip.on("flip", () => { refresh(); if (index() === 1) hint(900); });
+  flip.on("changeOrientation", refresh);
+  flip.on("changeState", e => {
+    if (e.data === "user_fold" || e.data === "flipping") {
+      if (book.contains(document.activeElement)) document.activeElement.blur();
+    }
+  });
+  setTimeout(refresh, 30);
+
+  /* buttons, tabs, keys */
+  function goTo(n) {
+    stopHint();
+    n = Math.max(0, Math.min(LAST, n));
+    if (reduced) { flip.turnToPage(n); return; }
+    const spread = i => isTwo() ? Math.ceil(i / 2) : i;
+    if (spread(n) !== spread(index())) flip.flip(n, "bottom");
+  }
+  function step(dir) {
+    stopHint();
+    if (reduced) { dir > 0 ? flip.turnToNextPage() : flip.turnToPrevPage(); }
+    else { dir > 0 ? flip.flipNext("bottom") : flip.flipPrev("bottom"); }
+  }
+  $("#prev").addEventListener("click", () => step(-1));
+  $("#next").addEventListener("click", () => step(1));
+  $$("[data-tab]").forEach(t => t.addEventListener("click", () => goTo(+t.dataset.tab)));
+  $$("[data-go]").forEach(b => b.addEventListener("click", () => goTo(+b.dataset.go)));
+  document.addEventListener("keydown", e => {
+    if (e.target.closest("input,select,textarea")) return;
+    if (e.key === "ArrowRight") step(1);
+    if (e.key === "ArrowLeft") step(-1);
+  });
+
+  /* ── keep taps on controls from turning the page ── */
+  $$(".interactive, a, button", book).forEach(el =>
+    ["pointerdown", "mousedown", "touchstart", "mousemove"].forEach(type =>
+      el.addEventListener(type, e => { e.stopPropagation(); if (type !== "mousemove") stopHint(); }, { passive: true })));
+
+  /* ── a long touch must not be followed by a second, emulated click ── */
+  let touchAt = 0, longTouchEnd = 0;
+  book.addEventListener("touchstart", () => touchAt = Date.now(), { capture: true, passive: true });
+  book.addEventListener("touchend", () => { if (Date.now() - touchAt >= 240) longTouchEnd = Date.now(); }, { capture: true, passive: true });
+  book.addEventListener("mousedown", e => { if (Date.now() - longTouchEnd < 700) e.stopPropagation(); }, true);
+
+  /* ── on one-page view the library ignores taps on a cover's left/right side ── */
+  let down = null;
+  book.addEventListener("mousedown", e => { stopHint(); down = [e.clientX, e.clientY]; }, true);
+  addEventListener("mouseup", e => {
+    if (!down || isTwo()) { down = null; return; }
+    const still = Math.hypot(e.clientX - down[0], e.clientY - down[1]) < 6;
+    const x = (e.clientX - book.getBoundingClientRect().left) / dim.pw;
+    down = null;
+    if (!still) return;
+    if (index() === 0 && x <= .42) step(1);
+    else if (index() === LAST && x > .42) step(-1);
+  });
+
+  /* ── corner peek: once as a hint, and on mouse hover ── */
+  let hintTimers = [], peeking = false, hinted = new Set();
+  function corner(on) {
+    if (on === peeking) return;
+    const r = flip.getBoundsRect(), c = flip.getFlipController();
+    if (on && flip.getState() !== "read") return;
+    if (!on && flip.getState() !== "fold_corner") { peeking = false; return; }
+    peeking = on;
+    c.showCorner(on
+      ? { x: r.left + r.width - 12, y: r.top + r.height - 12 }
+      : { x: r.left + r.pageWidth, y: r.top + r.height / 2 });
+  }
+  function stopHint() { hintTimers.forEach(clearTimeout); hintTimers = []; }
+  function hint(delay) {
+    const at = index();
+    if (reduced || hinted.has(at)) return;
+    hinted.add(at); stopHint();
+    hintTimers = [
+      setTimeout(() => { if (index() === at) corner(true); }, delay),
+      setTimeout(() => corner(false), delay + 1300)
+    ];
+  }
+  hint(1600);
+
+  book.addEventListener("mousemove", e => {
+    if (reduced || e.buttons || !matchMedia("(hover:hover)").matches) return;
+    const r = book.getBoundingClientRect(), i = index();
+    const nearRight = r.right - e.clientX < 70 && r.bottom - e.clientY < 70;
+    if (nearRight && i < LAST) { stopHint(); corner(true); }
+    else if (peeking && !hintTimers.length) corner(false);
+  });
+  book.addEventListener("mouseleave", () => { if (!hintTimers.length) corner(false); });
+
+  /* ── resize and rotation ── */
+  let resizeTimer, lastWidth = innerWidth;
+  addEventListener("resize", () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(() => {
+      // the on-screen keyboard only changes the height: leave the book alone while typing
+      const typing = document.activeElement.matches("input,textarea,select");
+      if (typing && innerWidth === lastWidth) return;
+      lastWidth = innerWidth;
+      const next = measure();
+      if (next.two === dim.two && next.pw === dim.pw && next.ph === dim.ph) return;   // nothing to redraw
+      stopHint(); corner(false);
+      dim = next; sizeBox();
+      Object.assign(flip.getSettings(), limits());
+      flip.update(); fit(); refresh();
+    }, 150);
+  });
+  // after the keyboard closes, catch up with any size change that was skipped
+  addEventListener("focusout", e => {
+    if (e.target.matches("input,textarea,select")) setTimeout(() => dispatchEvent(new Event("resize")), 300);
+  });
+})();
+
+/* ══════════ COLLECTING RSVPs IN GOOGLE SHEETS ══════════
+   1. New Google Sheet › Extensions › Apps Script, paste:
+
+      function doPost(e) {
+        const safe = v => /^[=+\-@]/.test(v || "") ? "'" + v : (v || "");
+        const p = e.parameter;
+        SpreadsheetApp.getActiveSpreadsheet().getSheets()[0]
+          .appendRow([new Date(), safe(p.nama), safe(p.kehadiran), safe(p.pax), safe(p.ucapan)]);
+        return ContentService.createTextOutput("ok");
+      }
+
+   2. Deploy › New deployment › Web app. Execute as: Me. Access: Anyone.
+   3. Paste the /exec URL into CONFIG.rsvpEndpoint and send one test reply.
+*/
+</script>
+</body>
+</html>
